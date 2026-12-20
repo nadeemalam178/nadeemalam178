@@ -1,75 +1,37 @@
-# Hi there, I'm Nadeem Alam 👋
+# Nadeem Alam
 
-### Data Analyst, Full-Stack Developer & Mobile Application Engineer
-📍 **Patna, Bihar, India** | 🎓 **MCA Candidate (SMU) • B.Ed • B.Sc. Mathematics (Hons)**  
-💼 **Data Analyst at JSPT Consultants Pvt. Ltd.**  
-🌐 **Portfolio:** [nadeem-portfolio.vercel.app](https://nadeem-portfolio.vercel.app) | ✉️ **Email:** [alamnadeem178@gmail.com](mailto:alamnadeem178@gmail.com) | 🔗 **LinkedIn:** [nadeem-alam-2853b9232](https://www.linkedin.com/in/nadeem-alam-2853b9232)
+**Data Analyst | Full-Stack Developer | Flutter Engineer**
 
----
+I build practical software that connects data, automation, and everyday workflows—from analytics dashboards and reporting pipelines to web and mobile applications.
 
-### 🚀 About Me
-- 🔭 **Building:** High-performance cross-platform mobile apps (Flutter / Dart), robust full-stack web platforms (Next.js / TypeScript), and automated data pipelines (Python / SQL).
-- 📊 **Specialization:** Operational MIS reporting, multi-sheet automation with Google Apps Script & Python, relational database architecture, and offline-first mobile systems.
-- 💡 **AI & Vision:** Integrating Google Gemini Vision & Multimodal reasoning into practical consumer and enterprise mobile applications.
-- 🎯 **Actively Open for:** Software Engineering, Full-Stack, Mobile (Flutter), and Data Analytics roles.
+[Portfolio](https://nadeem-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/nadeem-alam-2853b9232) · [Email](mailto:alamnadeem178@gmail.com) · Patna, India
 
----
+## What I work on
 
-### 🛠️ Core Tech Stack & Toolkit
+- **Data and analytics:** Python, SQL, Excel/Sheets, operational MIS, and reporting automation
+- **Web applications:** TypeScript, React, Next.js, JavaScript, and REST APIs
+- **Mobile applications:** Flutter, Dart, Firebase, and offline-first workflows
+- **Automation:** data processing, scheduled tasks, and workflow integrations
 
-| Category | Technologies & Frameworks |
-|---|---|
-| **Mobile & Cross-Platform** | Flutter, Dart, Kotlin (Jetpack Compose), Android Architecture Components, Riverpod, Provider |
-| **Frontend & Web** | Next.js (App Router), React 19, TypeScript, JavaScript (ESNext), Tailwind CSS v4, HTML5/CSS3 |
-| **Backend & APIs** | Node.js, Python (FastAPI, Flask), RESTful APIs, Serverless Functions |
-| **Data Analytics & Database** | SQL, PostgreSQL, MySQL, SQLite, Looker Studio, Google Apps Script, Pandas, Excel / Sheets |
-| **Cloud & DevOps** | Google Firebase (Firestore, Auth, Storage), Vercel, Netlify, Git, GitHub Actions CI/CD |
+## Featured projects
 
----
+| Project | What it does |
+| --- | --- |
+| [Sarkari Job Alert](https://github.com/nadeemalam178/sarkari-job-alert-app) | Flutter app for government recruitment updates, qualification matching, and alerts. |
+| [Shalimar Store](https://github.com/nadeemalam178/shalimar-store) | Retail mobile app for product catalog, inventory workflows, and customer ordering. |
+| [ZP Dashboard](https://github.com/nadeemalam178/ZP-Dashboard) | Interactive district and member analytics dashboard with reporting features. |
+| [SangathanSearch](https://github.com/nadeemalam178/SangathanSearch) | Searchable organizational directory with district-level drilldowns. |
+| [PREPTAKE](https://github.com/nadeemalam178/preptake) | Mobile-first exam preparation platform for teacher eligibility and recruitment exams. |
+| [Portfolio](https://github.com/nadeemalam178/nadeem-portfolio) | Personal portfolio and data workbench built with Next.js, React, and TypeScript. |
 
-### 🌟 Featured Flagship Projects
+## Technologies
 
-#### 1. 🛍️ [Shalimar Store (v4.2.1)](https://github.com/nadeemalam178/shalimar-store)
-> **Since 1988 — Trust & Quality General Store Mobile App** *(Patna, Bihar)*  
-- Production-grade dual-mode retail and inventory mobile application built with **Flutter & Dart**.
-- **Gemini 3.6 Flash AI Hub:** 1-tap snap photo-to-product auto-tagging, handwritten chit parser, and automated deals generator.
-- Real-time catalog & stock sync powered by **Google Firebase Firestore** with offline-first caching.
-- Direct WhatsApp ordering, zero-fee UPI checkout, role-based store management, and automatic in-app startup OTA updates.
+`Flutter` `Dart` `TypeScript` `React` `Next.js` `Python` `SQL` `PostgreSQL` `Firebase` `GitHub Actions`
 
-#### 2. 🏥 [Radiant Hospitals HMS](https://github.com/nadeemalam178/radiant-hospitals-hms)
-> **Production-Grade Hospital Management System**  
-- Enterprise healthcare system with clinical triage OPD, IPD bed occupancy matrix, pharmacy dispensing, laboratory reports, and unified billing.
-- Engineered with **Next.js**, **React**, **TypeScript**, and relational SQL architecture.
+## Connect
 
-#### 3. 🎯 [Sarkari Job Alert App (v2.4.2)](https://github.com/nadeemalam178/sarkari-job-alert-app)
-> **Official Government Recruitment Intelligence & Tracking App**  
-- Native **Flutter** mobile client with custom glassmorphism design system supporting dynamic AMOLED dark theme.
-- Automated multi-portal scraper (RRB, SSC, UPSC, State PSC) and qualification matching engine.
-- Automated background sync via GitHub Actions cron pipelines with push notifications.
+- **Portfolio:** [nadeem-portfolio.vercel.app](https://nadeem-portfolio.vercel.app)
+- **LinkedIn:** [Nadeem Alam](https://www.linkedin.com/in/nadeem-alam-2853b9232)
+- **Email:** [alamnadeem178@gmail.com](mailto:alamnadeem178@gmail.com)
 
-#### 4. 🌐 [Personal 3D Spatial Portfolio](https://github.com/nadeemalam178/nadeem-portfolio)
-> **Interactive Data Workbench & Portfolio**  
-- Engineered with **Next.js 16**, **React 19**, **Tailwind CSS v4**, and **Framer Motion**.
-- Features in-browser SQL query runner, synthetic dataset explorations, and ATS-optimized printable CV generator.
-
-#### 5. 🔍 [SangathanSearch](https://github.com/nadeemalam178/SangathanSearch)
-> **High-Performance Organizational Contact Directory**  
-- Instant client-side search engine indexing 50,000+ organizational records with sub-10ms response times.
-- Chunked compressed JSON data architecture with district-level drilldowns.
-
----
-
-### 📈 GitHub Overview
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nadeemalam178&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="Nadeem's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nadeemalam178&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
-</p>
-
----
-
-### 📬 Connect With Me
-- 💼 **LinkedIn:** [linkedin.com/in/nadeem-alam-2853b9232](https://www.linkedin.com/in/nadeem-alam-2853b9232)
-- 🌐 **Portfolio Website:** [nadeem-portfolio.vercel.app](https://nadeem-portfolio.vercel.app)
-- 📧 **Direct Email:** [alamnadeem178@gmail.com](mailto:alamnadeem178@gmail.com)
-- 🐙 **GitHub:** [@nadeemalam178](https://github.com/nadeemalam178)
+Open to opportunities in data analytics, full-stack development, and mobile engineering.
